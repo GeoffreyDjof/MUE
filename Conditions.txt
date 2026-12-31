@@ -1,0 +1,50 @@
+MUE · Les traces du vivant
+Préversion gratuite pour Mac à puce Apple, édition 3.6.0 (60)
+
+AVERTISSEMENT
+
+Cette préversion gratuite est signée localement. Elle n'est pas notarisée par Apple. macOS peut bloquer son ouverture et son lancement n'est pas garanti. Ne désactivez aucune protection de votre Mac pour l'ouvrir.
+
+CONDITIONS POUR LE JOUEUR
+
+1. Objet et autorisation
+
+Ces conditions concernent l'utilisation de la préversion gratuite de MUE, qui comprend les six chapitres du jeu. Elles s'appliquent dans les limites du droit applicable et sous réserve des articles 4 et 5.
+
+Le titulaire des droits sur les apports propres au jeu vous autorise à jouer à cette préversion gratuitement, à titre personnel et uniquement sur un Mac à puce Apple. Aucun paiement ne vous est demandé. Tout usage commercial du jeu est exclu. Ces limites d'usage s'appliquent à l'autorisation portant sur le jeu.
+
+Cette autorisation ne s'accompagne d'aucun code source ni d'aucun droit d'exploitation supplémentaire du jeu. Les autres droits du titulaire sur ses apports sont réservés, dans les limites du droit impératif et des droits accordés par les licences de tiers.
+
+2. Technologie Unreal intégrée
+
+Le jeu intègre une technologie Unreal nécessaire à son fonctionnement. Vous pouvez l'utiliser uniquement telle qu'elle est intégrée au jeu, et dans la mesure nécessaire pour y jouer. Les présentes conditions n'accordent aucun autre droit sur cette technologie.
+
+3. Exclusions relatives à la technologie Unreal intégrée
+
+Les exclusions suivantes valent pour l'éditeur du jeu comme pour le fournisseur de cette technologie. Chacune s'applique séparément, dans les limites permises par le droit applicable.
+
+a) Déclarations
+Aucune déclaration, expresse ou implicite, n'est faite au sujet de cette technologie, notamment sur ses qualités, ses performances ou son aptitude à un usage particulier.
+
+b) Garanties
+Aucune garantie, expresse, implicite ou légale, n'est accordée au sujet de cette technologie, notamment quant à sa qualité, à sa conformité, à son aptitude à un usage particulier ou à l'absence d'erreurs ou d'interruptions.
+
+c) Conditions
+Toute condition relative à cette technologie, qu'elle soit expresse, implicite ou légale, est exclue. Cela comprend notamment, sans s'y limiter, les conditions portant sur sa qualité, sa conformité ou son aptitude à un usage particulier.
+
+d) Responsabilité
+Toute responsabilité liée à cette technologie, à son utilisation ou à l'impossibilité de l'utiliser est exclue, quel qu'en soit le fondement et quelle que soit la nature du dommage.
+
+4. Droits impératifs du joueur
+
+Rien dans ces conditions n'exclut ni ne réduit les droits, garanties ou recours dont la loi applicable ne permet pas de vous priver. Les limites et exclusions ci-dessus ne s'appliquent pas dans la mesure où la loi les interdit.
+
+5. Composants de tiers
+
+Les composants de tiers restent régis par leurs propres licences. Ces conditions, y compris les limites d'usage de l'article 1, ne retirent aucun droit accordé par ces licences et n'interdisent rien de ce qu'elles permettent. En cas de contradiction au sujet d'un tel composant, sa licence prévaut.
+
+Le fichier Notices.txt indique où trouver les crédits, les notices des polices et les avis logiciels réunis dans Licences/.
+
+6. Obligations de l'éditeur
+
+Les obligations de l'éditeur envers les titulaires de droits et les fournisseurs de composants restent les siennes. Ces conditions ne les transfèrent pas au joueur.
